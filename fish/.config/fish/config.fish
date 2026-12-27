@@ -28,10 +28,6 @@ if status is-interactive
     abbr -a dots 'cd ~/dotfiles && git status'
 end
 
-if uwsm check may-start; then
-    exec uwsm start hyprland.desktop
-end
-
 set -gx MANPAGER "sh -c 'col -bx | bat -l man -p'"
 set -gx BAT_THEME ansi
 set -g fish_greeting
