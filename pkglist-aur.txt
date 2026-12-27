@@ -1,0 +1,14 @@
+cordial-git
+hactool-git
+hyprmod
+matcha-gtk-theme
+openssl-1.1
+paru-bin-debug
+paru-debug
+protonplus
+protonup-qt
+qogir-icon-theme
+rar
+spotify
+yay
+yay-debug
