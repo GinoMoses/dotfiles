@@ -1,49 +1,11 @@
-# Dotfiles
+# dotfiles
 
-Personal linux config files managed using [chezmoi](https://github.com/twpayne/chezmoi)
+Arch + Hyprland configs, managed with GNU Stow.
 
-# Instructons for personal use
+## Install
 
-## Install chezmoi
-
-### Generic
-```bash
-sh -c "$(curl -fsLS get.chezmoi.io)"
+```sh
+git clone https://github.com/GinoMoses/dotfiles.git ~/dotfiles
+cd ~/dotfiles
+stow hypr waybar kitty fish nvim fuzzel btop easyeffects gtk-3.0 gtk-4.0 uwsm autostart solaar misc git tmux
 ```
-
-### Arch
-```bash
-sudo pacman -S chezmoi
-```
-
-## Init on new machine
-
-```bash
-chezmoi init git@github.com:GinoMoses/dotfiles.git
-chezmoi apply
-```
-
-## Update config
-
-```bash
-chezmoi update
-```
-
-## Edit files
-
-```bash
-chezmoi edit ~/.zshrc
-chezmoi edit ~/.config/nvim
-chezmoi edit ...
-```
-
-## Commit and push changes
-
-```bash
-chezmoi cd
-git add .
-git commit -m "message"
-git push
-```
-
-

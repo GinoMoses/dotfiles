@@ -1,0 +1,40 @@
+* {
+  font-family: "JetbrainsMono Nerd Font", monospace;
+  font-weight: 500;
+  font-size: 14px;
+}
+
+window#waybar {
+  background: rgba(18, 24, 17, 0.99);
+  border: 1px solid #0B0F0B;
+  border-radius: 10px;
+  color: #cacecd;
+  margin: 6px 8px;
+  padding: 0;
+}
+
+.modules-left,
+.modules-center,
+.modules-right {
+  padding: 4px 16px;
+}
+
+#workspaces button {
+    padding: 0 3px;
+    margin: 0 4px;
+    border-radius: 50%;
+    background: transparent;
+    color: #cacecd;
+}
+
+#clock, #cpu, #memory, #pulseaudio, #tray {
+  padding: 0 10px;
+}
+
+#network {
+  padding: 0 10px;
+}
+
+#network.disconnected {
+  color: #f38ba8;
+}
