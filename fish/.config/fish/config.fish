@@ -13,6 +13,19 @@ if status is-interactive
     alias cp 'cp -v'
     alias mv 'mv -v'
     alias rm 'rm -v'
+
+    abbr -a gs 'git status'
+    abbr -a ga 'git add'
+    abbr -a gc 'git commit -m'
+    abbr -a gp 'git push'
+    abbr -a gl 'git log --oneline -10'
+    abbr -a pacup 'sudo pacman -Syu'
+    abbr -a pacin 'sudo pacman -S'
+    abbr -a pacrm 'sudo pacman -Rns'
+    abbr -a pacorph 'pacman -Qtdq'
+    abbr -a sctl 'sudo systemctl'
+    abbr -a jctl 'journalctl -xeu'
+    abbr -a dots 'cd ~/dotfiles && git status'
 end
 
 if uwsm check may-start; then
